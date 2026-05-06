@@ -1,0 +1,16 @@
+
+
+
+body {
+    background-image: url("splatoon 3.jpg");
+}
+head {
+    color: whitesmoke;
+
+}
+p {
+    color: whitesmoke;
+}
+table, th, td {
+  border: 1px solid gray;
+}
